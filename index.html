@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>プライバシーポリシー | スキマ Chrome拡張機能</title>
+<style>
+  :root {
+    --text: #202124;
+    --muted: #5f6368;
+    --line: #dadce0;
+    --accent: #4f8ef7;
+    --bg: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 24px 16px 64px;
+    color: var(--text);
+    background: var(--bg);
+    font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Noto Sans JP", sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  h1 {
+    font-size: 24px;
+    margin: 0 0 4px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid var(--accent);
+  }
+  .updated { color: var(--muted); font-size: 14px; margin: 12px 0 32px; }
+  h2 {
+    font-size: 18px;
+    margin: 36px 0 12px;
+    padding-left: 10px;
+    border-left: 4px solid var(--accent);
+  }
+  p { margin: 12px 0; }
+  ul { margin: 12px 0; padding-left: 24px; }
+  li { margin: 6px 0; }
+  code {
+    padding: 2px 6px;
+    background: #f1f3f4;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+  a { color: var(--accent); }
+  .box {
+    margin: 16px 0;
+    padding: 14px 16px;
+    background: #f8f9fa;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+  }
+  footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>プライバシーポリシー</h1>
+  <p class="updated">スキマ Chrome拡張機能 ／ 最終更新日：2026年7月12日</p>
+
+  <p>
+    「スキマ Chrome拡張機能」（以下、本拡張機能）は、Googleカレンダーと連携し、
+    予定の入っていない空き時間を検索して表示するツールです。
+    本ポリシーは、本拡張機能が取り扱う情報とその方針について説明します。
+  </p>
+
+  <h2>1. 取得する情報</h2>
+  <p>本拡張機能は、Google Calendar API を通じて以下の情報を取得します。</p>
+  <ul>
+    <li>カレンダーの予定のタイトル、開始時刻、終了時刻</li>
+    <li>カレンダー名およびカレンダーID</li>
+  </ul>
+  <p>
+    メールアドレスやその他の個人情報を取得することはありません。
+  </p>
+
+  <h2>2. 利用目的</h2>
+  <p>取得した情報は、以下の目的にのみ使用します。</p>
+  <ul>
+    <li>指定された条件にもとづく空き時間の計算と表示</li>
+    <li>検索対象とするカレンダーをユーザーが選択できるようにするため</li>
+  </ul>
+  <p>これら以外の目的で使用することはありません。</p>
+
+  <h2>3. データの保存と処理</h2>
+  <ul>
+    <li>カレンダーのデータをサーバーに保存することはありません。</li>
+    <li>すべての処理は、ユーザーのブラウザ内で完結します。</li>
+    <li>外部のサーバーにカレンダーデータを送信することはありません。</li>
+  </ul>
+
+  <div class="box">
+    <strong>アクセストークンの取り扱いについて</strong>
+    <p style="margin-bottom:0">
+      本拡張機能は、Chrome の <code>chrome.identity</code> API を使用して認証を行います。
+      アクセストークンは Chrome によって安全に管理されており、
+      本拡張機能が独自にトークンを保存することはありません。
+    </p>
+  </div>
+
+  <h2>4. 拡張機能の権限について</h2>
+  <p>本拡張機能は、動作のために以下の権限を使用します。</p>
+  <ul>
+    <li><code>identity</code>：Googleアカウントによる認証を行うため</li>
+    <li><code>storage</code>：ユーザーの設定（検索条件など）を保持するため</li>
+    <li><code>sidePanel</code>：ブラウザのサイドパネルに画面を表示するため</li>
+    <li><code>https://www.googleapis.com/*</code>：Google Calendar API と通信するため</li>
+  </ul>
+  <p>
+    上記以外の目的で、これらの権限を使用することはありません。
+    閲覧中のウェブページの内容を読み取ったり、変更したりすることはありません。
+  </p>
+
+  <h2>5. Googleカレンダーのデータの扱い</h2>
+  <p>
+    本拡張機能が要求する権限は、以下の<strong>読み取り専用</strong>スコープのみです。
+  </p>
+  <ul>
+    <li><code>calendar.events.readonly</code>：カレンダーの予定を読み取る</li>
+    <li><code>calendar.calendarlist.readonly</code>：カレンダーの一覧を読み取る</li>
+  </ul>
+  <p>
+    カレンダーへの書き込み、編集、削除は一切行いません。
+    「Googleカレンダーで予定作成」の機能は、Googleカレンダーの予定作成画面を新しいタブで開くのみで、
+    本拡張機能が API を通じて予定を登録することはありません。
+  </p>
+
+  <h2>6. 第三者への提供</h2>
+  <p>取得した情報について、以下を行うことはありません。</p>
+  <ul>
+    <li>第三者への販売、提供、共有</li>
+    <li>広告配信への利用</li>
+    <li>AIモデルの学習への利用</li>
+  </ul>
+  <p>
+    本拡張機能は、Google API サービスから取得した情報の使用および他アプリへの移転において、
+    <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">
+    Google API Services User Data Policy</a> に準拠します。これには Limited Use の要件が含まれます。
+  </p>
+
+  <h2>7. 権限の取り消し</h2>
+  <p>
+    本拡張機能に付与したアクセス権限は、いつでも取り消すことができます。
+    <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">
+    Googleアカウントの権限管理ページ</a>から解除してください。
+  </p>
+
+  <h2>8. 本ポリシーの変更</h2>
+  <p>
+    本ポリシーの内容は、必要に応じて変更されることがあります。
+    変更した場合は、このページの最終更新日を更新します。
+  </p>
+
+  <h2>9. お問い合わせ</h2>
+  <p>
+    本ポリシーおよび本拡張機能に関するお問い合わせは、以下までご連絡ください。
+  </p>
+  <p>
+    メールアドレス：<a href="mailto:tetsugaku4@gmail.com">tetsugaku4@gmail.com</a>
+  </p>
+
+  <footer>
+    スキマ Chrome拡張機能 — プライバシーポリシー
+  </footer>
+
+</div>
+</body>
+</html>
